@@ -68,9 +68,9 @@ export function bottleSVG(gin, { fill = 1, size = 1 } = {}) {
   <path d="${o.d}" fill="url(#${id}g)"/>
   <rect x="0" y="${liqTop}" width="${W}" height="${BASE - liqTop}" fill="url(#${id}l)" clip-path="url(#${id}c)"/>
   ${deco.join("")}
-  <rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="3" fill="${b.label}" ${lum(b.label) > 0.8 ? 'stroke="rgba(0,0,0,.08)"' : ""}/>
+  <rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="1" fill="${b.label}" ${lum(b.label) > 0.8 ? 'stroke="rgba(0,0,0,.08)"' : ""}/>
   <line x1="${lx + 6}" x2="${lx + lw - 6}" y1="${ly + lh * 0.3}" y2="${ly + lh * 0.3}" stroke="${b.ink}" stroke-opacity=".35" stroke-width=".8"/>
-  <text x="${CX}" y="${ly + lh * 0.56}" text-anchor="middle" font-family="Poppins,system-ui,sans-serif" font-weight="700" font-size="${fs * 0.82}" letter-spacing=".4" fill="${b.ink}">${esc(text)}</text>
+  <text x="${CX}" y="${ly + lh * 0.56}" text-anchor="middle" font-family="Poppins,system-ui,sans-serif" font-weight="600" font-size="${fs * 0.82}" letter-spacing=".4" fill="${b.ink}">${esc(text)}</text>
   <text x="${CX}" y="${ly + lh * 0.78}" text-anchor="middle" font-family="Poppins,system-ui,sans-serif" font-size="5.2" letter-spacing="1.4" fill="${b.ink}" fill-opacity=".7">${gin.abv ? esc(gin.abv) + "% VOL" : "GIN"}</text>
   <rect x="${CX - s.nw / 2 - 3}" y="${o.yn - s.ch}" width="${s.nw + 6}" height="${s.ch + 2}" rx="3" fill="${b.cap}"/>
   <path d="M${o.L + 7} ${o.yb + 10} L${o.L + 7} ${BASE - 14}" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
