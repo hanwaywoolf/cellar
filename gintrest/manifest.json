@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Gintrest",
+  "short_name": "Gintrest",
+  "description": "Scan, rate and match gins. Find your next bottle and its perfect serve.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0f0e",
+  "theme_color": "#0a0f0e",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
