@@ -88,7 +88,7 @@ function Discover() {
   return `<header class="top"><div class="wordmark">Gin<span>trest</span></div>
       <button class="icon-btn" data-go="#/unlock" aria-label="Account">${Store.get().unlocked ? "✦" : "◇"}</button></header>
     ${hero}
-    <div class="search"><span>⌕</span><input id="q" type="search" placeholder="Search 45+ gins, botanicals, countries" value="${esc(T.query)}" autocomplete="off"/></div>
+    <div class="search"><span>⌕</span><input id="q" type="search" placeholder="Search gins, botanicals, countries" value="${esc(T.query)}" autocomplete="off"/></div>
     <div class="chips">${["All", ...Object.keys(STYLES)].map(s => `<button class="chip ${(T.styleFilter || "All") === s ? "on" : ""}" data-act="style" data-v="${esc(s)}">${esc(s)}</button>`).join("")}</div>
     ${picks.length && !T.query ? section("Picked for your palate", scroller(picks.map(p => tile(p.gin, { score: p.score })))) : ""}
     <div id="grid-wrap">${grid()}</div>`;
