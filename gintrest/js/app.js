@@ -212,7 +212,8 @@ function Match() {
   return `<header class="top"><h1 class="page">Match</h1></header>
     <div class="seg">${[["neighbours", "Neighbours"], ["complements", "Round out"], ["palate", "For you"]].map(([k, l]) => `<button class="${T.lens === k ? "on" : ""}" data-act="lens" data-v="${k}">${l}</button>`).join("")}</div>
     ${T.lens === "neighbours" ? `<div class="seed-row">${seeds.map(g => `<button class="seed ${g.id === seed.id ? "on" : ""}" data-act="seed" data-id="${esc(g.id)}">${bottleArt(g, { size: .22 })}<span>${esc(g.short || g.name)}</span></button>`).join("")}
-      <button class="seed pick" data-act="pickseed"><span class="plus">＋</span><span>Any gin</span></button></div>` : ""}
+      <button class="seed pick" data-act="pickseed"><span class="plus">＋</span><span>Any gin</span></button></div>
+      ${T.pickingSeed ? `<div class="search seed-search"><span>⌕</span><input id="seedq" type="search" placeholder="Pick a gin to match against" autocomplete="off"/></div><div class="rows" id="seed-results"></div>` : ""}` : ""}
     <p class="muted pad-x">${blurb}</p>
     <div class="rows">${list.join("") || `<p class="muted pad">Nothing yet.</p>`}</div>`;
 }
@@ -488,12 +489,14 @@ document.addEventListener("click", async e => {
       case "remove": Store.removeFromShelf(id); toast("Removed"); rerender(); return;
       case "wish": Store.toggleWish(id); rerender(); return;
       case "jump": $("#" + v)?.scrollIntoView({ behavior: "smooth" }); return;
-      case "seed": T.seed = id; T.lens = "neighbours"; location.hash === "#/match" ? rerender() : (location.hash = "#/match"); return;
-      case "pickseed": { const q = prompt("Which gin? (name)"); if (!q) return; const m = E.findByName(q, Store.gins()) || { gin: E.search(q, Store.gins())[0] }; if (m?.gin) { T.seed = m.gin.id; rerender(); } else toast("No gin found by that name"); return; }
+      case "seed": T.seed = id; T.lens = "neighbours"; T.pickingSeed = false; location.hash === "#/match" ? rerender() : (location.hash = "#/match"); return;
+      case "pickseed": T.pickingSeed = !T.pickingSeed; rerender(); if (T.pickingSeed) $("#seedq")?.focus(); return;
       case "lens": T.lens = v; rerender(); return;
       case "mood": T.menuTaste.has(v) ? T.menuTaste.delete(v) : T.menuTaste.add(v); rerender(); return;
       case "unlock": Store.unlock(); toast("Lifetime access unlocked"); rerender(); return;
-      case "reset": if (confirm("Delete your shelf, ratings and scans on this device?")) { Store.reset(); location.hash = "#/"; } return;
+      case "reset":
+        if (!T.confirmReset) { T.confirmReset = true; act.textContent = "Tap again to delete your shelf, ratings and scans"; setTimeout(() => { T.confirmReset = false; }, 4000); return; }
+        T.confirmReset = false; Store.reset(); location.hash = "#/"; return;
       case "closescan": stopCamera(); history.length > 1 ? history.back() : (location.hash = "#/"); return;
       case "shoot": { const f = grabFrame(); if (f) processImage(f); else $("#file").click(); return; }
       case "keep": keepFound(v === "shelf"); return;
@@ -514,6 +517,11 @@ document.addEventListener("click", async e => {
 
 document.addEventListener("input", e => {
   if (e.target.id === "q") { T.query = e.target.value; $("#grid-wrap").innerHTML = grid(); }
+  if (e.target.id === "seedq") {
+    const q = e.target.value.trim();
+    $("#seed-results").innerHTML = q ? E.search(q, Store.gins()).slice(0, 6).map(g =>
+      `<button class="row" data-act="seed" data-id="${esc(g.id)}"><div class="row-art">${bottleArt(g, { size: .3 })}</div><div class="row-body"><div class="row-name">${esc(g.name)}</div><div class="row-sub">${esc(g.style)} · ${esc(g.country)}</div></div></button>`).join("") : "";
+  }
   if (e.target.dataset.act === "fill") Store.setFill(e.target.dataset.id, e.target.value / 100);
 });
 document.addEventListener("change", e => {

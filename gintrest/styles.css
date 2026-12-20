@@ -202,6 +202,8 @@ small { font-size: .72em; color: var(--mute); font-weight: 400; }
 .seed.pick { justify-content: center; }
 .seed .plus { font-size: 24px; color: var(--ink); }
 .pad-x.muted { margin-bottom: 12px; }
+.seed-search { margin-top: -4px; }
+#seed-results { margin-bottom: 14px; }
 
 /* learn */
 .trainer .flight { display: flex; flex-direction: column; gap: 4px; margin: 12px 0; }

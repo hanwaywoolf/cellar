@@ -9,9 +9,8 @@ const AXIS_KEYS = AXES.map(a => a.id).join(",");
 const GIN_SCHEMA = `{"name":string,"distillery":string,"country":string,"style":"London Dry"|"Contemporary"|"Plymouth"|"Old Tom"|"Navy Strength"|"Genever"|"Flavoured"|"Sloe","abv":number,"botanicals":string[],"profile":{${AXES.map(a => `"${a.id}":0-10`).join(",")}},"sweet":0-10,"note":string,"serve":{"garnish":string,"tonic":"Indian"|"Light"|"Mediterranean"|"Elderflower"|"Aromatic"|"Half & half"|"Soda"|"Ginger ale"|"None","glass":string,"ratio":string}}`;
 
 function bridge() {
-  if (!window.claude || typeof window.claude.complete !== "function")
-    throw new Error("The gin-ID service isn't connected. Deploy with the /claude function and an ANTHROPIC_API_KEY.");
-  return window.claude;
+  if (!window.GintrestAI) throw new Error("The gin-ID service isn't connected. Deploy with the /claude function and an ANTHROPIC_API_KEY.");
+  return window.GintrestAI;
 }
 
 function splitDataUrl(u) {
