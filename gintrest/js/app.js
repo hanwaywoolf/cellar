@@ -533,7 +533,7 @@ document.addEventListener("submit", e => {
 window.addEventListener("hashchange", render);
 render();
 
-if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("/sw.js").catch(() => {});
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("./sw.js").catch(() => {});
 
 // expose for debugging and tests
 window.Gintrest = { Store, E, AI, T, render };

@@ -52,7 +52,7 @@ To run locally without the function, serve the folder (`python3 -m http.server`)
 ## Before launch
 
 - **Catalogue accuracy.** Flavour profiles and perfect serves in `js/data.js` are editorial estimates written for the prototype. Have a gin specialist review them; they drive every recommendation.
-- **Type and shape.** Matches Vinterest: Poppins 600 for headings, labels and buttons, 500 for chips and tabs, 400 for body; squared-off 6–10px corners instead of pills.
+- **Type and shape.** Poppins Light (300) in tracked capitals for headings, labels and controls, Regular (400) for body; squared-off 6–10px corners.
 - **Bottle imagery.** Bottles are generated SVGs so nothing is licensed or scraped. Set `image` on a gin to use a real product shot; affiliate retailers usually supply image feeds, and barcode scans already pull the Open Food Facts front image when one exists.
 - **Barcodes.** No barcodes are bundled. They're learned from confirmed scans and looked up on Open Food Facts. Add `barcodes: ["..."]` per gin once you have verified EANs from partners.
 - **Payment.** Wire the unlock button to a one-time purchase (Stripe Checkout for web, or App Store / Play billing if wrapped as a native app) and verify server-side.
