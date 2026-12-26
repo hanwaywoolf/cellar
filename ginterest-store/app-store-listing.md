@@ -24,7 +24,7 @@ Everything to paste into App Store Connect, in the order the screens ask for it.
 
 **Promotional text (170)**
 
-Scan any gin to see what it tastes like, how to serve it and how well it suits you. Ten flavours, a botanical wheel, bar-menu scanning and a layout made for iPad.
+Scan any gin to see what it tastes like, how to serve it and how well it suits you. Ten flavours, a botanical wheel, bar-menu scanning and the perfect serve for every gin.
 
 **Description (4000)**
 
@@ -72,9 +72,6 @@ LEARN
 • Styles, tonics and mixers explained, with the brands worth knowing.
 • Six short courses, from what makes a gin to garnishes and glassware, each with a quiz. Earn points and move up six levels, from Curious to Master Distiller.
 
-MADE FOR IPHONE AND IPAD
-On an iPad, Ginterest uses the whole screen: turn it on its side for a two-column layout with the bottle beside its details.
-
 YOUR ACCOUNT, IF YOU WANT ONE
 Ginterest works without signing in. Create an account and your shelf, ratings, notes and progress follow you to any device.
 
@@ -99,19 +96,16 @@ gin,tonic,cocktail,botanicals,juniper,distillery,bar,spirits,tasting,rating,shel
 
 ## 4. Screenshots
 
-Ten captioned pictures per device, in the `captioned` folder beside this file, made the way Vinterest's are (a headline over the app's screen). JPEG, no transparency.
+The first release is for iPhone only, so App Store Connect asks for iPhone screenshots alone. Ten captioned pictures per size, in the `captioned` folder beside this file. JPEG, no transparency.
 
 | Apple's slot | Files | Size |
 |---|---|---|
 | iPhone 6.9" display | `iphone-6.9-01` to `-10` | 1320 × 2868 |
 | iPhone 6.3" display (the slot App Store Connect asks for first) | `iphone-6.3-01` to `-10` | 1206 × 2622 |
-| iPad 13" display | `ipad-01` to `-10` | 2064 × 2752 |
 
-Upload in numbered order: match, story, bar menu, shelf, GinDNA, serve, flavour wheel, discover, learn, home. The first three are what shows in search results, so they carry the hook, the match and the bar menu.
+Upload in numbered order: match, story, bar menu, shelf, GinDNA, serve, flavour wheel, discover, learn, home.
 
-To make them again after the app changes: `npm run build`, then `npm run gin:store:shots` in the vinterest repository.
-
-The plain, uncaptioned screens from the first pass are still in `screenshots`.
+The `ipad-*` files are for the later update that adds iPad. Don't upload them now.
 
 ## 5. In-app purchase
 
