@@ -40,7 +40,7 @@ SCAN ANYTHING
 Can't scan it? Search by name instead.
 
 A MATCH FOR YOUR TASTE
-Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice, plus how dry or sweet it is. Rate a few gins you've tried and Ginterest gives every other gin a match score out of 100, with the reason in plain words: "It leads with citrus and floral, and floral is what you rate highest."
+Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice, plus how dry or sweet it is. Rate any gin you try, at home, at a bar or at a friend's (it doesn't have to be on your shelf), and Ginterest gives every other gin a match score out of 100, with the reason in plain words: "It leads with citrus and floral, and floral is what you rate highest."
 
 EVERY GIN, EXPLAINED
 • What it tastes like, in one sentence and on a flavour chart.
@@ -54,7 +54,7 @@ THE PERFECT SERVE
 Garnish, mixer, glass and ratio for each gin, and why it works. Know whether to reach for Indian tonic, a light tonic, Mediterranean, elderflower or soda, and whether it wants a slice of grapefruit or a sprig of rosemary.
 
 YOUR SHELF
-See your bottles standing on the shelf, or as a list sorted by newest, top rated or name. Rate each to a tenth of a star, so a 4.2 and a 4.6 stay different. Add a tasting note and track how much is left in the bottle. Ginterest shows which flavours your shelf covers and suggests the gin that would round it out. Keep a wishlist for the ones you haven't bought yet.
+See every bottle you own standing on the shelf, or as a list sorted by newest, top rated or name. Add a tasting note to each and track how much is left in the bottle. Ginterest shows which flavours your shelf covers and suggests the gin that would round it out. Keep a wishlist for the ones you haven't bought yet.
 
 GINDNA
 Your taste, worked out from your own ratings:
@@ -103,7 +103,7 @@ The first release is for iPhone only, so App Store Connect asks for iPhone scree
 | iPhone 6.9" display | `iphone-6.9-01` to `-10` | 1320 × 2868 |
 | iPhone 6.3" display (the slot App Store Connect asks for first) | `iphone-6.3-01` to `-10` | 1206 × 2622 |
 
-Upload in numbered order: match, story, bar menu, shelf, GinDNA, serve, flavour wheel, discover, learn, home.
+Upload in numbered order: match, story, bar menu, shelf, GinDNA, serve, flavour wheel, discover, learn, home. They were remade on 27 December from the current app (new Home, new Shelf).
 
 The `ipad-*` files are for the later update that adds iPad. Don't upload them now.
 
