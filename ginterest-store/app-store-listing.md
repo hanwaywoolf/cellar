@@ -68,7 +68,7 @@ Browse the catalogue by flavour or style. Tap a bottle you own to see the gins t
 LEARN
 • A flavour wheel with every botanical beside the flavour it gives. Tap one to see what it tastes like, why it's in gin and which gins show it.
 • Styles, tonics and mixers explained, with the brands worth knowing.
-• Six short courses, from what makes a gin to garnishes and glassware, each with a quiz. Earn points and move up six levels, from Curious to expert.
+• Six short courses, from what makes a gin to garnishes and glassware, each with a quiz. Earn points and move up six levels, from Curious to Master Distiller.
 
 MADE FOR IPHONE AND IPAD
 On an iPad, Ginterest uses the whole screen: turn it on its side for a two-column layout with the bottle beside its details.
