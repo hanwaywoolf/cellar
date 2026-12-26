@@ -24,7 +24,7 @@ Everything to paste into App Store Connect, in the order the screens ask for it.
 
 **Promotional text (170)**
 
-Scan any gin to see what it tastes like, how to serve it and how well it suits you. Ten flavours, a botanical wheel, bar-menu scanning and the perfect serve for every gin.
+Scan any gin to see what it tastes like, how to serve it and how well it suits you. Ten flavours, a botanical wheel, bar-menu scanning and a perfect serve for every gin.
 
 **Description (4000)**
 
