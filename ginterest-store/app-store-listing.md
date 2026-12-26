@@ -31,30 +31,57 @@ Scan any gin to see what it tastes like, how to serve it and how well it suits y
 Ginterest is the gin companion. Point your camera at a bottle and it tells you what's in it, where it's from, how to serve it, and how well it matches your taste.
 
 SCAN ANYTHING
-• A label: one bottle, read in seconds.
-• A whole shelf: one photo adds every bottle it can read.
-• A barcode: for the shop, when the label faces away.
+• A label: one bottle, read in seconds, including special editions and small distilleries.
+• A whole shelf: one photo of your home bar adds every bottle it can read.
+• A barcode: for the shop, when the label faces away. Barcodes never count against your scans.
 • A bar's menu: every gin on the list, ranked for you, with the one to order at the top.
+Can't scan it? Search by name instead.
 
 A MATCH FOR YOUR TASTE
-Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice. Rate a few gins you've tried and Ginterest gives every other gin a match score, with the reason in plain words.
+Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice, plus how dry or sweet it is. Rate a few gins you've tried and Ginterest gives every other gin a match score out of 100, with the reason in plain words: "It leads with citrus and floral, and floral is what you rate highest."
+
+EVERY GIN, EXPLAINED
+• What it tastes like, in one sentence and on a flavour chart.
+• Its botanicals, colour-coded by the flavour each one gives.
+• Where it's distilled, down to the town, on a map.
+• Its style and strength: London Dry, Old Tom, Navy Strength, sloe and more.
+• Similar gins to try next.
+• A short story you can play: taste, origin and serve, one screen at a time.
 
 THE PERFECT SERVE
-Garnish, mixer, glass and ratio for each gin, and why it works.
+Garnish, mixer, glass and ratio for each gin, and why it works. Know whether to reach for Indian tonic, a light tonic, Mediterranean, elderflower or soda, and whether it wants a slice of grapefruit or a sprig of rosemary.
 
 YOUR SHELF
-See your bottles standing on the shelf. Rate each to a tenth of a star, add a tasting note, and track how much is left. Ginterest shows which flavours your shelf covers and which gin would round it out.
+See your bottles standing on the shelf, or as a list sorted by newest, top rated or name. Rate each to a tenth of a star, so a 4.2 and a 4.6 stay different. Add a tasting note and track how much is left in the bottle. Ginterest shows which flavours your shelf covers and suggests the gin that would round it out. Keep a wishlist for the ones you haven't bought yet.
 
 GINDNA
-Your taste, worked out from your ratings: your portrait across the ten flavours, the botanicals in your favourites, and Ginsights that tell you what to look for on a label and what to ask for at the bar.
+Your taste, worked out from your own ratings:
+• Your portrait across the ten flavours.
+• The styles you rate highest and the botanicals your favourites share.
+• Ginsights: what to look for on a label, what to pour with it, and what to avoid.
+• A line to say at the bar when you don't know the list.
+The more you rate, the sharper it gets.
+
+DISCOVER
+Browse the catalogue by flavour or style. Tap a bottle you own to see the gins that taste most like it. Find something completely different when you want a change. Search by gin, botanical or country.
 
 LEARN
-A flavour wheel with every botanical beside the flavour it gives. Styles, tonics and mixers explained. Short courses and quizzes that take you from curious to expert.
+• A flavour wheel with every botanical beside the flavour it gives. Tap one to see what it tastes like, why it's in gin and which gins show it.
+• Styles, tonics and mixers explained, with the brands worth knowing.
+• Six short courses, from what makes a gin to garnishes and glassware, each with a quiz. Earn points and move up six levels, from Curious to expert.
+
+MADE FOR IPHONE AND IPAD
+On an iPad, Ginterest uses the whole screen: turn it on its side for a two-column layout with the bottle beside its details.
+
+YOUR ACCOUNT, IF YOU WANT ONE
+Ginterest works without signing in. Create an account and your shelf, ratings, notes and progress follow you to any device.
 
 FAIR PRICING
-Free to start, with 8 bottles on your shelf and a monthly allowance of scans. One payment unlocks unlimited bottles and many more scans, for life. No subscription. No ads.
+Free to start, with 8 bottles on your shelf, 10 label scans and searches a month, and 3 shelf or menu scans a month. One payment unlocks unlimited bottles, 150 label scans and 20 shelf or menu scans a month, for life. No subscription. No ads. Barcodes, and gins Ginterest already knows, never count.
 
-Ginterest is for people of legal drinking age. Please drink responsibly.
+Ginterest doesn't sell or deliver alcohol. It's for people of legal drinking age. Please drink responsibly.
+
+From the makers of Vinterest, the wine companion.
 
 **Keywords (100, comma separated, no spaces)**
 
