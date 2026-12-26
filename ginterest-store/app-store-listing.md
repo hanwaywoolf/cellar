@@ -99,14 +99,19 @@ gin,tonic,cocktail,botanicals,juniper,distillery,bar,spirits,tasting,rating,shel
 
 ## 4. Screenshots
 
-In the `screenshots` folder beside this file.
+Ten captioned pictures per device, in the `captioned` folder beside this file, made the way Vinterest's are (a headline over the app's screen). JPEG, no transparency.
 
-| Apple's slot | Folder | Size |
+| Apple's slot | Files | Size |
 |---|---|---|
-| iPhone 6.9" display (required) | `iphone-6.9` | 1290 × 2796 |
-| iPad 13" display (required because the app runs on iPad) | `ipad-13-portrait` or `ipad-13-landscape` | 2064 × 2752 or 2752 × 2064 |
+| iPhone 6.9" display | `iphone-6.9-01` to `-10` | 1320 × 2868 |
+| iPhone 6.3" display (the slot App Store Connect asks for first) | `iphone-6.3-01` to `-10` | 1206 × 2622 |
+| iPad 13" display | `ipad-01` to `-10` | 2064 × 2752 |
 
-Upload in numbered order: home, gin match, shelf, GinDNA, flavour wheel, discover. Pick one iPad orientation, not both. These are plain app screens without caption banners.
+Upload in numbered order: match, story, bar menu, shelf, GinDNA, serve, flavour wheel, discover, learn, home. The first three are what shows in search results, so they carry the hook, the match and the bar menu.
+
+To make them again after the app changes: `npm run build`, then `npm run gin:store:shots` in the vinterest repository.
+
+The plain, uncaptioned screens from the first pass are still in `screenshots`.
 
 ## 5. In-app purchase
 
