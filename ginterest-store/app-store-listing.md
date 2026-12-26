@@ -28,7 +28,9 @@ Scan any gin to see what it tastes like, how to serve it and how well it suits y
 
 **Description (4000)**
 
-Ginterest is the gin companion. Point your camera at a bottle and it tells you what's in it, where it's from, how to serve it, and how well it matches your taste.
+Your next favourite gin is one scan away.
+
+Point your camera at any bottle to see what's in it, where it's from, the perfect serve, and a match score built from your own taste.
 
 SCAN ANYTHING
 • A label: one bottle, read in seconds, including special editions and small distilleries.
