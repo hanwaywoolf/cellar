@@ -175,6 +175,26 @@ My reading of what the app sends to the server. Check it against your own unders
 
 Review usually takes one to three days. To be live before New Year's, submit by 28 December.
 
+## For the first update
+
+Text to add to the listing when the first update is submitted. Not for version 1.0.
+
+**What's New**
+
+Cocktails. Scan a bar's cocktail list and Ginterest ranks every gin cocktail for your taste, judged on the whole drink and not just its gin.
+
+**Add to the description, under SCAN ANYTHING**
+
+• Already have a photo? Upload it. Every scan works from your photo library as well as the camera: a friend's shelf, a menu you snapped last week, a bottle from a holiday.
+
+**Replace the bar menu line under SCAN ANYTHING with**
+
+• A bar's menu: the gin list or the cocktail list. Every gin and every gin cocktail, ranked for you, with the one to order at the top.
+
+**Promotional text (can be changed any time, no review needed)**
+
+New: scan a cocktail list and see which gin cocktail suits you best. Plus upload any photo you already have: a shelf, a label or a menu.
+
 ## Not yet tested
 
 - The TestFlight workflow has never run for Ginterest.
