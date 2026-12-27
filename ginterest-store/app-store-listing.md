@@ -37,10 +37,11 @@ SCAN ANYTHING
 • A whole shelf: one photo of your home bar adds every bottle it can read.
 • A barcode: for the shop, when the label faces away. Barcodes never count against your scans.
 • A bar's menu: every gin on the list, ranked for you, with the one to order at the top.
-Can't scan it? Search by name instead.
+Already have a photo? Upload it: a friend's shelf, a menu you snapped last week, a bottle from a holiday.
+Can't scan it at all? Search by name instead.
 
 A MATCH FOR YOUR TASTE
-Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice, plus how dry or sweet it is. Rate any gin you try, at home, at a bar or at a friend's (it doesn't have to be on your shelf), and Ginterest gives every other gin a match score out of 100, with the reason in plain words: "It leads with citrus and floral, and floral is what you rate highest."
+Every gin is placed on ten flavours: juniper, citrus, fruit, berry, floral, green, herbal, savoury, earthy and spice, plus how dry or sweet it is. Which flavour leads, which follows, the style and the sweetness make 2,160 kinds of gin it can tell apart. Rate any gin you try, at home, at a bar or at a friend's (it doesn't have to be on your shelf), and Ginterest gives every other gin a match score out of 100, with the reason in plain words: "It leads with citrus and floral, and floral is what you rate highest."
 
 EVERY GIN, EXPLAINED
 • What it tastes like, in one sentence and on a flavour chart.
@@ -68,7 +69,7 @@ DISCOVER
 Browse the catalogue by flavour or style. Tap a bottle you own to see the gins that taste most like it. Find something completely different when you want a change. Search by gin, botanical or country.
 
 LEARN
-• A flavour wheel with every botanical beside the flavour it gives. Tap one to see what it tastes like, why it's in gin and which gins show it.
+• A flavour wheel with 34 botanicals, each beside the flavour it gives. Tap one to see what it tastes like, why it's in gin and which gins show it.
 • Styles, tonics and mixers explained, with the brands worth knowing.
 • Six short courses, from what makes a gin to garnishes and glassware, each with a quiz. Earn points and move up six levels, from Curious to Master Distiller.
 
