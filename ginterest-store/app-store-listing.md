@@ -150,7 +150,7 @@ My reading of what the app sends to the server. Check it against your own unders
 | Purchase history | Yes (through RevenueCat) | Yes | App functionality |
 | Other user content | Yes, if signed in: shelf, ratings, tasting notes, quiz progress | Yes | App functionality |
 | Product interaction | Yes: a count of scans by kind, with no photo, gin or text kept | Yes | App functionality |
-| Photos | No. A photo is sent to be read and is not stored | n/a | n/a |
+| Photos or videos | Yes, if signed in: a small copy of a label photo can be saved with a bottle on the shelf. Photos sent only to be read are not stored | Yes | App functionality |
 | Location | No. The country is chosen by the user, not looked up | n/a | n/a |
 
 ## 8. App Review information
