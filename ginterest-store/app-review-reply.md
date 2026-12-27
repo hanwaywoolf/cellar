@@ -4,10 +4,11 @@ Fill in the two [square brackets], then paste the text into the App Store Connec
 
 ---
 
-Hello, thank you for the review. We have uploaded a new build. Our answers are below, and the screen recording is attached.
+Hello, thank you for the review. We have uploaded a new build, 1.0 (51), which adds in-app account deletion and a review sign-in. Our answers are below, and the screen recording is attached.
 
 1. SCREEN RECORDING
-Recorded on a physical device. It shows launch, the age check, scanning a gin, rating it, the shelf, sign-in, buying Lifetime Access, and account deletion. Users cannot post content to or message one another, so there are no reporting or blocking controls. Ratings and tasting notes are private to the user.
+Recorded on a physical device running the latest operating system. It starts with launching the app and shows the age check, browsing and searching, scanning a bottle, rating it, scanning a bar menu, the shelf, creating an account and signing in, buying Lifetime Access, and deleting the account.
+Users cannot post to or message each other, so there are no reporting or blocking controls. Ratings, notes and photos are private to the user. A scan can add a gin's factual details (name, flavours, serve) to our catalogue. No user's text, photo or identity is shown with it, and we can correct or remove any entry.
 
 2. PURPOSE AND AUDIENCE
 Ginterest is a guide to gin for adults of legal drinking age. Shelves and bar menus list many gins with little explanation, so people tend to buy the one they already know. Ginterest identifies a gin from a photo or barcode, explains its flavour, botanicals, origin and how to serve it, and shows how well it suits the user's own ratings. It also has short courses about gin. It does not sell or deliver alcohol.
@@ -22,7 +23,7 @@ No account is needed.
   Email: [REVIEWER_EMAIL]
   Code: [REVIEWER_CODE]
   Tap "Email me a code", then type the code above.
-- To delete an account: Account > Delete my account.
+- To delete an account: Account > Delete my account. To test this, please sign in with an email address of your own, so the review account above stays available.
 
 4. EXTERNAL SERVICES
 - Anthropic (Claude): AI that reads scanned photos and describes gins. Photos sent for reading are not stored. If a user adds a scanned bottle to their shelf, a small copy of its label photo may be saved with it, privately, in their own account.
